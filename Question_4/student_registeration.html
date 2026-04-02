@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="./style.css">
+ 
+</head>
+<body>
+
+    <div class="main">
+        <form id="studentForm">
+            <h2 class="main1">STUDENT REGISTRATION</h2>
+            
+            <table class="main2">
+                <tbody>
+                    <tr>
+                        <td><label>Student Name:</label></td>
+                        <td><input type="text" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Father Name:</label></td>
+                        <td><input type="text" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Email ID:</label></td>
+                        <td><input type="email" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Phone Number:</label></td>
+                        <td><input type="number" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Gender:</label></td>
+                        <td>
+                            <input type="radio" name="Gender" required> Male
+                            <input type="radio" name="Gender"> Female
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label>D.O.B:</label></td>
+                        <td><input type="date" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Blood Group:</label></td>
+                        <td>
+                            <select class="demo" required>
+                                <option value="">Select</option>
+                                <option>A+</option><option>B+</option><option>O+</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label>Department:</label></td>
+                        <td><input type="text" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Year:</label></td>
+                        <td>
+                            <select class="demo" required>
+                                <option value="">Select</option>
+                                <option>I Year</option><option>II Year</option><option>III Year</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label>Nationality:</label></td>
+                        <td><input type="text" class="demo" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Hobby:</label></td>
+                        <td><input type="text" class="demo" placeholder="e.g. Reading" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Address:</label></td>
+                        <td><textarea rows="2" class="demo" required></textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td style="padding-top: 15px;">
+                            <input class="main3" type="button" value="Register" onclick="validateAndRegister()"> 
+                            <input class="main3" type="reset" value="Clear">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </form>
+    </div>
+
+    <script>
+        function validateAndRegister() {
+            const form = document.getElementById('studentForm');
+
+            if (form.checkValidity()) {
+                alert("Registered Successfully!");
+                form.reset(); 
+            } else {
+                alert("Please enter all the details.");
+            }
+        }
+    </script>
+
+</body>
+</html>

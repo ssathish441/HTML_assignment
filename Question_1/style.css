@@ -1,0 +1,56 @@
+body {
+    background-color: #fcfcfc;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px; 
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.block {
+    background-color: #cccccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.demo {
+    display: flex;
+    justify-content: flex-start; 
+    height: 60px;
+}
+
+.logo { 
+    width: 30%; 
+}
+
+.nav { 
+    width: 70%; 
+}
+.banner { 
+    height: 120px; 
+}
+.intro { 
+    height: 100px; 
+}
+
+.box-group {
+    display: grid;
+    grid-template-columns: 1fr   1fr 1fr; 
+    gap: 15px; 
+}
+
+.box { 
+    height: 300px; 
+}
+
+.footer { 
+    height: 40px; 
+}

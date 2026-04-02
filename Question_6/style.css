@@ -1,0 +1,71 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 1500px; 
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #ffdf00;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    z-index: 100;
+}
+
+.hero {
+    position: relative; 
+    height: 400px;
+    background: url('https://www.byblos.com/wp-content/uploads/Restaurant-IL-Giardino_Hotel-Byblos_Saint-Tropez-%C2%A9Stephan-Julliard-7-1600x1000.jpg');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.book-btn {
+    position: relative;
+    left: 50px;
+    top: 20px;
+    padding: 12px 24px;
+    background: #d32f2f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.promo-badge {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ff3d00;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.welcome {
+    position: static;
+    background-color: #e3f2fd; 
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.specials {
+    position: static;
+    background-color: #e8f5e9; 
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.reviews {
+    position: static;
+    padding: 50px 20px;
+    text-align: center;
+}
+  
